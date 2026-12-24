@@ -105,20 +105,7 @@ Provides a dark-themed dashboard designed to reflect the appearance and workflow
 - **Pandas** — Security event data handling
 - **HTML/CSS** — Custom interface styling
 - **Git/GitHub** — Version control and project hosting
-
----
-
-## Cybersecurity Concepts Demonstrated
-
-- Security monitoring
-- Security event analysis
-- Windows authentication events
-- Threat detection
-- Brute-force attack identification
-- Security alert classification
-- SOC analyst workflows
-- Authentication monitoring
-
+  
 ---
 
 ## Author
